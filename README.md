@@ -1,5 +1,16 @@
 # Statistical AI Text Detection with Evidence-Guided Prompts
 
+<!-- header:recruiter -->
+[![CI](https://github.com/gupta1705/Evidence-Guided-AI-Text-Detection/actions/workflows/ci.yml/badge.svg)](https://github.com/gupta1705/Evidence-Guided-AI-Text-Detection/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?logo=gradio&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-gpt--oss--120b%20on%20Groq-2563EB)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Render-46E3B7?logo=render&logoColor=white)](https://evidence-guided-ai-text-detection.onrender.com/)
+
+> **In short:** plain-Python statistics produce evidence about a text; five prompt versions (V0–V4) feed that evidence to an LLM. The final few-shot prompt was the only design with 100% schema-valid JSON, labelled no human text as AI, and, in a small 10-text sample, flipped its label far less often under typos and prompt injection than the plain prompt. I led a team of five.
+
+![Prototype screenshot](docs/screenshot.png)
+
 **Course:** Prompt Engineering (SCSE4041), Bennett University
 **Team Golden Girls:** Vedansh Gupta (lead), Vartika Manish, Vibhor,
 Sahin Garg, V Hasini
