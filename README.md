@@ -7,7 +7,7 @@
 ![LLM](https://img.shields.io/badge/LLM-gpt--oss--120b%20on%20Groq-2563EB)
 [![Live demo](https://img.shields.io/badge/Live%20demo-Render-46E3B7?logo=render&logoColor=white)](https://evidence-guided-ai-text-detection.onrender.com/)
 
-> **In short:** plain-Python statistics produce evidence about a text; five prompt versions (V0–V4) feed that evidence to an LLM. The final few-shot prompt was the only design with 100% schema-valid JSON, labelled no human text as AI, and, in a small 10-text sample, flipped its label far less often under typos and prompt injection than the plain prompt. I led a team of five.
+> **In short:** plain-Python statistics produce evidence about a text; five prompt versions (V0–V4) feed that evidence to an LLM. The two few-shot prompts (V3, V4) were the only designs with 100% schema-valid JSON; none of the prompts labelled a human text as AI; and in a small 10-text sample the final prompt (V4) flipped its label far less often under typos and prompt injection than the plain prompt. I led a team of five.
 
 ![Prototype screenshot](docs/screenshot.png)
 
