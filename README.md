@@ -1,8 +1,8 @@
 # Statistical AI Text Detection with Evidence-Guided Prompts
 
 **Course:** Prompt Engineering (SCSE4041), Bennett University
-**Team Golden Girls:** Vedansh Gupta (lead, S24CSEU0173), Vartika Manish (S24CSEU0169), Vibhor (S24CSEU0176),
-Sahin Garg (S24CSEU0443), V Hasini (S24CSEU0114)
+**Team Golden Girls:** Vedansh Gupta (lead), Vartika Manish, Vibhor,
+Sahin Garg, V Hasini
 **Faculty:** Saurabh R Srivastava
 
 **Prototype:** https://evidence-guided-ai-text-detection.onrender.com/ (free plan: the first visit can take about a minute while it wakes up)  ·  **Milestone 2 PDF:** [`docs/`](docs/)  ·  **Changes since Milestone 1:**
