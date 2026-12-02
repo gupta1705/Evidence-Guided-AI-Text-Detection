@@ -1,4 +1,4 @@
-"""Screenshots of real app runs for the Milestone 2 PDF (app must be running on 127.0.0.1:7861).
+"""Screenshots of real app runs for the README (app must be running on 127.0.0.1:7861).
 
 python docs/shoot_app.py   ->  docs/screenshot_test<N>.png for the tests listed in SHOTS
 """

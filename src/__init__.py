@@ -1,4 +1,4 @@
-"""Statistical AI Text Detection with Evidence-Guided Prompts (SCSE4041 Prompt Engineering).
+"""Statistical AI Text Detection with Evidence-Guided Prompts.
 
 A plain-Python statistical algorithm computes reproducible evidence from an English text, a transparent
 statistical baseline turns that evidence into a score and a cautious three-way label, and a pretrained

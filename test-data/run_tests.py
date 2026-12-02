@@ -1,4 +1,4 @@
-"""Milestone 2 test table: run the final prompt (V4) and algorithm v2 on fixed inputs and save the outputs.
+"""Fixed test table: run the final prompt (V4) and algorithm v2 on fixed inputs and save the outputs.
 
 Run from the repository root (needs data/test.csv, the frozen models and GROQ_API_KEY in .env):
 

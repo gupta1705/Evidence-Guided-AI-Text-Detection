@@ -1,4 +1,4 @@
-"""Draw the four Milestone 2 diagrams into docs/ (python docs/make_diagrams.py)."""
+"""Draw the four project diagrams into docs/ (python docs/make_diagrams.py)."""
 
 from pathlib import Path
 

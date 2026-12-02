@@ -2,30 +2,25 @@
 
 <!-- header:recruiter -->
 [![CI](https://github.com/gupta1705/Evidence-Guided-AI-Text-Detection/actions/workflows/ci.yml/badge.svg)](https://github.com/gupta1705/Evidence-Guided-AI-Text-Detection/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Gradio](https://img.shields.io/badge/Gradio-F97316?logo=gradio&logoColor=white)
 ![LLM](https://img.shields.io/badge/LLM-gpt--oss--120b%20on%20Groq-2563EB)
 [![Live demo](https://img.shields.io/badge/Live%20demo-Render-46E3B7?logo=render&logoColor=white)](https://evidence-guided-ai-text-detection.onrender.com/)
 
-> **In short:** plain-Python statistics produce evidence about a text; five prompt versions (V0–V4) feed that evidence to an LLM. The two few-shot prompts (V3, V4) were the only designs with 100% schema-valid JSON; none of the prompts labelled a human text as AI; and in a small 10-text sample the final prompt (V4) flipped its label far less often under typos and prompt injection than the plain prompt. I led a team of five.
+> **In short:** plain-Python statistics produce evidence about a text; five prompt versions (V0–V4) feed that evidence to an LLM. The two few-shot prompts (V3, V4) were the only designs with 100% schema-valid JSON; none of the prompts labelled a human text as AI; and in a small 10-text sample the final prompt (V4) flipped its label far less often under typos and prompt injection than the plain prompt.
 
 ![Prototype screenshot](docs/screenshot.png)
 
-**Course:** Prompt Engineering (SCSE4041), Bennett University
-**Team Golden Girls:** Vedansh Gupta (lead), Vartika Manish, Vibhor,
-Sahin Garg, V Hasini
-**Faculty:** Saurabh R Srivastava
-
-**Prototype:** https://evidence-guided-ai-text-detection.onrender.com/ (free plan: the first visit can take about a minute while it wakes up)  ·  **Milestone 2 PDF:** [`docs/`](docs/)  ·  **Changes since Milestone 1:**
-[`CHANGELOG.md`](CHANGELOG.md)
+**Prototype:** https://evidence-guided-ai-text-detection.onrender.com/ (free plan: the first visit can take about a minute while it wakes up)
 
 **Open and run it locally:** `pip install -r requirements.txt`, then `python -m src.app` and open
 http://127.0.0.1:7861. "Compute statistics" works offline; "Ask the LLM" needs a free Groq key in `.env`
 (`GROQ_API_KEY=...`, see `.env.example`).
 
 **Where things are:** `prompts/` (v1-v4 = prompt versions V0-V3, `final/` = V4, the prompt the solution uses),
-`src/` (the code), `test-data/` (Milestone 2 test inputs, saved outputs and the script that produced them),
-`docs/` (diagrams, screenshots, Milestone 2 PDF), `results/` (evaluation tables), `tests/` (unit tests).
+`src/` (the code), `test-data/` (fixed test inputs, saved outputs and the script that produced them),
+`docs/` (diagrams, screenshots), `results/` (evaluation tables), `tests/` (unit tests).
 
 A statistical algorithm in plain Python computes reproducible evidence from an English text. A transparent
 statistical baseline turns that evidence into a score and a cautious label. A pretrained LLM then reads the
@@ -140,7 +135,7 @@ turned ’ into ', so "don’t" is one token). Sentences are split after `.`, `!
 5. Everything is frozen in `models/baseline.json` and never refitted on test data. Validation and test metrics
    are reported **with and without** the 100-word rule, for all texts, for the texts with at least 100 words
    (the row to read for the human false-positive rate among texts that can be labelled), and by word-count
-   band, so the team can judge that precaution (`results/baseline_validation.md`, `results/baseline_metrics.md`).
+   band, so a reviewer can judge that precaution (`results/baseline_validation.md`, `results/baseline_metrics.md`).
 
 ## Algorithm v2: stylometric logistic regression (`src/stylometry.py`)
 
@@ -480,8 +475,8 @@ Findings so far (20 texts, so the 95% intervals are wide):
 
 ```
 prompts/           saved prompt versions: v1..v4 = V0..V3, final/ = V4 (one .txt per prompt)
-test-data/         Milestone 2 test inputs, saved outputs, run_tests.py
-docs/              diagrams, screenshots, Milestone 2 PDF and abstract
+test-data/         fixed test inputs, saved outputs, run_tests.py
+docs/              diagrams and screenshots
 src/config.py      paths, seed, limits, labels, providers
 src/text_utils.py  normalize_text, fixed tokenizer, sentence splitter, truncate_words
 src/data.py        HC3 loading, cleaning, question-disjoint balanced splits, summary.json
@@ -499,12 +494,6 @@ src/app.py         Gradio interface
 src/reporting.py   CSV / Markdown / JSONL writers
 tests/             offline tests (synthetic HC3-like corpus, mock provider)
 ```
-
-## Team contributions (proposed in the form)
-
-Vedansh Gupta: coordination and statistical integration. Vartika Manish: prompt design and versioning. Vibhor:
-labelled data and reference statistics. Sahin Garg: robustness and false positives. V Hasini: interface and
-structured explanations.
 
 ## References
 

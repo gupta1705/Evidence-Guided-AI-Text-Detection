@@ -18,5 +18,5 @@ ranges and two statistical labels. **Ask the LLM** sends the text and its statis
 (Groq) with our final prompt (V4) and shows the label, evidence, limitations and validity checks.
 Use public or anonymised text only. The result supports a human reviewer; it never proves who wrote a text.
 
-Team Golden Girls - SCSE4041 Prompt Engineering, Bennett University.
+Built by Vedansh Gupta.
 Code, prompts and tests: https://github.com/gupta1705/Evidence-Guided-AI-Text-Detection
